@@ -1,0 +1,6 @@
+---
+import Shell from '../layouts/Shell.astro';
+import Projects from '../components/Projects.astro';
+import {url} from '../data';
+---
+<Shell title="Programmer portfolio" description="Explore Navid’s Android, backend and web programming projects."><section class="hero"><small>Navid Tahmaasbi · Programmer</small><h1>From backend<br/>to <em>interface.</em></h1><p class="intro">I’m Navid. I write software for Android and the web. Explore my projects, from Kotlin applications to Laravel backends.</p></section><div class="row"><h2>Selected work</h2><a href={url('work/')}>All projects →</a></div><Projects/><section class="cta"><h2>Let’s talk software.</h2><a class="button" href={url('contact/')}>Get in touch ↗</a></section></Shell>

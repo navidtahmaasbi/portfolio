@@ -1,0 +1,25 @@
+{
+  "name": "programmer-site",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/navidtahmaasbi/portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/navidtahmaasbi/portfolio/issues"
+  },
+  "homepage": "https://github.com/navidtahmaasbi/portfolio#readme",
+  "dependencies": {
+    "astro": "6.0.0"
+  }
+}

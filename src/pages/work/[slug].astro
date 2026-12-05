@@ -1,0 +1,7 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import {projects,url,profile} from '../../data';
+export function getStaticPaths(){return projects.map(p=>({params:{slug:p.slug},props:{p}}))}
+const {p}=Astro.props;
+---
+<Shell title={p.title} description={p.description}><div class="hero"><a href={url('work/')}>← All work</a><h1>{p.title}<em>.</em></h1><small>{p.tech}</small></div><div class={'art '+p.style} aria-hidden="true"><b>{p.mark}</b></div><section class="copy"><h2>Inside the project</h2><p>{p.description}</p><p>{p.detail}</p><a class="button" href={profile+'/'+p.slug}>Explore the source ↗</a></section></Shell>
