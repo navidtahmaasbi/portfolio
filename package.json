@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/navidtahmaasbi/portfolio#readme",
   "dependencies": {
-    "astro": "6.0.0"
+    "astro": "^7.4.14"
   }
 }
